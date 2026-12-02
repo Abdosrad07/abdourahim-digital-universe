@@ -1,0 +1,9 @@
+# Never upload local secrets or heavy local artifacts
+.env
+.env*
+!.env.example
+node_modules
+.next
+.git
+*.log
+photo-archive

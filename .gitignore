@@ -23,3 +23,6 @@ photography-private/
 
 # Logs
 *.log
+
+.vercel
+.env*
