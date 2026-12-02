@@ -436,6 +436,68 @@ export const en: Dictionary = {
     ctaJourney: "View the journey",
     ctaGithub: "View GitHub",
   },
+  beyond: {
+    eyebrow: "Beyond",
+    title: "Curiosity does not stop at engineering.",
+    accent: "Understanding people as much as systems.",
+    lead: "A space for subjects that extend the technical work: entrepreneurship, psychology, communication, culture. No track record here — only acknowledged lines of curiosity.",
+    themesEyebrow: "Territories",
+    themesTitle: "Four ways to look at the same world.",
+    themesIntro:
+      "Different lenses, useful both for building products and for working with people.",
+    themes: [
+      {
+        index: "01",
+        title: "Entrepreneurship",
+        tag: "Use",
+        body: "Moving from an idea to real use: understanding a need, accepting product trade-offs, preferring evidence to talk.",
+      },
+      {
+        index: "02",
+        title: "Psychology",
+        tag: "Behaviour",
+        body: "Decisions, attention, motivation: an interest in what happens behind a click or a refusal. A lens for observation, not clinical expertise.",
+      },
+      {
+        index: "03",
+        title: "Communication",
+        tag: "Clarity",
+        body: "Making complexity readable: writing, explaining, listening. Documentation starts with care for the person who will read it.",
+      },
+      {
+        index: "04",
+        title: "Culture & food",
+        tag: "Context",
+        body: "What societies tell through their stories, tables and habits — and how that changes the way we design for them.",
+      },
+    ],
+    linksEyebrow: "Why these subjects",
+    linksTitle: "Technology is not judged on its own.",
+    linksIntro:
+      "These curiosities are not decoration: they shape what is useful, readable and adoptable.",
+    links: [
+      {
+        title: "Use before showcase",
+        body: "A tool only has value if it answers someone. Entrepreneurship keeps that constraint in view.",
+      },
+      {
+        title: "Listen before convincing",
+        body: "Useful communication starts by understanding the real question, not the one we would like to hear.",
+      },
+      {
+        title: "Stay a beginner",
+        body: "Every subject reminds us that we only know part of it. Curiosity is a discipline, not a slogan.",
+      },
+    ],
+    honestTitle: "What this page is not",
+    honestBody:
+      "Not a CV, not a list of titles or expertise. These themes are interests, presented as such, likely to evolve with reading and encounters.",
+    ctaEyebrow: "Talk",
+    ctaTitle: "These subjects are better discussed together.",
+    ctaBody: "If one of these lines meets your work, the contact page is open.",
+    ctaContact: "Contact me",
+    ctaJourney: "View the journey",
+  },
   sections: {
     journey: {
       title: "Journey",

@@ -435,6 +435,69 @@ export const fr = {
     ctaJourney: "Voir le parcours",
     ctaGithub: "Voir GitHub",
   },
+  beyond: {
+    eyebrow: "Au-delà",
+    title: "La curiosité ne s'arrête pas à l'ingénierie.",
+    accent: "Comprendre les personnes autant que les systèmes.",
+    lead: "Un espace pour les sujets qui prolongent la technique : entrepreneuriat, psychologie, communication, culture. Aucun palmarès ici — seulement des axes de curiosité assumés.",
+    themesEyebrow: "Territoires",
+    themesTitle: "Quatre façons de regarder le même monde.",
+    themesIntro:
+      "Des grilles de lecture différentes, utiles à la fois pour construire des produits et pour travailler avec des humains.",
+    themes: [
+      {
+        index: "01",
+        title: "Entrepreneuriat",
+        tag: "Usage",
+        body: "Passer d'une idée à un usage réel : comprendre un besoin, accepter les compromis d'un produit, préférer la preuve au discours.",
+      },
+      {
+        index: "02",
+        title: "Psychologie",
+        tag: "Comportement",
+        body: "Décisions, attention, motivation : un intérêt pour ce qui se joue derrière un clic ou un refus. Un angle d'observation, pas une expertise clinique.",
+      },
+      {
+        index: "03",
+        title: "Communication",
+        tag: "Clarté",
+        body: "Rendre le complexe lisible : écrire, expliquer, écouter. La documentation commence par le souci de celui qui lira.",
+      },
+      {
+        index: "04",
+        title: "Culture & gastronomie",
+        tag: "Contexte",
+        body: "Ce que les sociétés racontent à travers leurs récits, leurs tables et leurs habitudes — et ce que cela change dans la manière de concevoir pour elles.",
+      },
+    ],
+    linksEyebrow: "Pourquoi ces sujets",
+    linksTitle: "La technique ne se juge pas seule.",
+    linksIntro:
+      "Ces curiosités ne sont pas des décorations : elles décident de ce qui est utile, lisible et adoptable.",
+    links: [
+      {
+        title: "L'usage avant la vitrine",
+        body: "Un outil n'a de valeur que s'il répond à quelqu'un. L'entrepreneuriat rappelle cette contrainte.",
+      },
+      {
+        title: "Écouter avant de convaincre",
+        body: "La communication utile commence par comprendre la question réelle, pas celle qu'on aimerait entendre.",
+      },
+      {
+        title: "Rester débutant",
+        body: "Chaque sujet rappelle qu'on n'en connaît qu'une partie. La curiosité est une discipline, pas un slogan.",
+      },
+    ],
+    honestTitle: "Ce que cette page n'est pas",
+    honestBody:
+      "Ni un CV, ni une liste de titres ou d'expertises. Ces thèmes sont des intérêts, présentés comme tels, susceptibles d'évoluer avec les lectures et les rencontres.",
+    ctaEyebrow: "Échanger",
+    ctaTitle: "Ces sujets se discutent mieux à deux.",
+    ctaBody:
+      "Si l'un de ces axes rejoint ton travail, la page contact est ouverte.",
+    ctaContact: "Me contacter",
+    ctaJourney: "Voir le parcours",
+  },
   sections: {
     journey: {
       title: "Parcours",
