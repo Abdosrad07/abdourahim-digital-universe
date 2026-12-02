@@ -498,6 +498,54 @@ export const en: Dictionary = {
     ctaContact: "Contact me",
     ctaJourney: "View the journey",
   },
+  chess: {
+    eyebrow: "Chess",
+    title: "The game as a training ground.",
+    accent: "Public Chess.com data, without embellishment.",
+    lead: "The abdosrad07 profile, its ratings and the record of its public games, read directly from the Chess.com API. No Lichess profile exists under that name for now.",
+    profileLabel: "Profile",
+    countryLabel: "Country",
+    followersLabel: "Followers",
+    joinedLabel: "Joined",
+    lastOnlineLabel: "Last seen",
+    totalsEyebrow: "Public record",
+    totalsTitle: "All time controls combined.",
+    totalsIntro: "Total games listed by Chess.com for this account.",
+    totalGames: "Games",
+    totalWins: "Wins",
+    totalLosses: "Losses",
+    totalDraws: "Draws",
+    ratingsEyebrow: "Time controls",
+    ratingsTitle: "Current ratings and records.",
+    ratingsIntro:
+      "Five time controls tracked by Chess.com, with current rating, best rating and record.",
+    ratingLabel: "Rating",
+    bestLabel: "Best",
+    recordLabel: "Record",
+    gamesLabel: "games",
+    winsShort: "W",
+    lossesShort: "L",
+    drawsShort: "D",
+    modes: {
+      rapid: "Rapid",
+      blitz: "Blitz",
+      bullet: "Bullet",
+      daily: "Daily",
+      chess960: "Chess960",
+    },
+    noteTitle: "Public data only",
+    noteBody:
+      "Figures come from the public Chess.com API and are cached server-side. No private game or information from another account is displayed.",
+    emptyTitle: "Sync unavailable",
+    emptyBody:
+      "The Chess.com API did not respond right now. The profile remains available directly.",
+    ctaEyebrow: "Go further",
+    ctaTitle: "The game continues on Chess.com.",
+    ctaBody:
+      "Public games, live ratings and challenges stay on the original profile.",
+    ctaProfile: "View the Chess.com profile",
+    ctaContact: "Contact me",
+  },
   sections: {
     journey: {
       title: "Journey",
@@ -532,7 +580,7 @@ export const en: Dictionary = {
     chess: {
       title: "Chess corner",
       description:
-        "The abdosrad07 profile, game statistics and training goals.",
+        "The abdosrad07 profile on Chess.com, its ratings and the record of its public games.",
     },
     beyond: {
       title: "Beyond technology",

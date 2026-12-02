@@ -23,7 +23,8 @@ export function generateStaticParams() {
           section !== "projects" &&
           section !== "github" &&
           section !== "competitions" &&
-          section !== "beyond",
+          section !== "beyond" &&
+          section !== "chess",
       )
       .map((section) => ({ locale, section })),
   );

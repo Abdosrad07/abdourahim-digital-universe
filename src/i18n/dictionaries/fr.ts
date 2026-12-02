@@ -498,6 +498,54 @@ export const fr = {
     ctaContact: "Me contacter",
     ctaJourney: "Voir le parcours",
   },
+  chess: {
+    eyebrow: "Échecs",
+    title: "Le jeu comme terrain d'entraînement.",
+    accent: "Données publiques Chess.com, sans embellissement.",
+    lead: "Le profil abdosrad07, ses classements et le bilan de ses parties publiques, lus directement depuis l'API Chess.com. Aucun profil Lichess à ce nom n'est exposé pour l'instant.",
+    profileLabel: "Profil",
+    countryLabel: "Pays",
+    followersLabel: "Abonnés",
+    joinedLabel: "Inscrit le",
+    lastOnlineLabel: "Vu le",
+    totalsEyebrow: "Bilan public",
+    totalsTitle: "Toutes cadences confondues.",
+    totalsIntro: "Cumul des parties répertoriées par Chess.com pour ce compte.",
+    totalGames: "Parties",
+    totalWins: "Victoires",
+    totalLosses: "Défaites",
+    totalDraws: "Nulles",
+    ratingsEyebrow: "Cadences",
+    ratingsTitle: "Classements actuels et records.",
+    ratingsIntro:
+      "Cinq cadences suivies par Chess.com, avec classement actuel, meilleur classement et bilan.",
+    ratingLabel: "Classement",
+    bestLabel: "Record",
+    recordLabel: "Bilan",
+    gamesLabel: "parties",
+    winsShort: "V",
+    lossesShort: "D",
+    drawsShort: "N",
+    modes: {
+      rapid: "Rapide",
+      blitz: "Blitz",
+      bullet: "Bullet",
+      daily: "Quotidien",
+      chess960: "Chess960",
+    },
+    noteTitle: "Données publiques uniquement",
+    noteBody:
+      "Les chiffres proviennent de l'API publique Chess.com et sont mis en cache côté serveur. Aucune partie privée ni information d'un autre compte n'est affichée.",
+    emptyTitle: "Synchronisation indisponible",
+    emptyBody:
+      "L'API Chess.com n'a pas répondu pour le moment. Le profil reste consultable directement.",
+    ctaEyebrow: "Aller plus loin",
+    ctaTitle: "La partie continue sur Chess.com.",
+    ctaBody:
+      "Les parties publiques, les classements en direct et les défis restent sur le profil d'origine.",
+    ctaProfile: "Voir le profil Chess.com",
+    ctaContact: "Me contacter",
+  },
   sections: {
     journey: {
       title: "Parcours",
@@ -532,7 +580,7 @@ export const fr = {
     chess: {
       title: "Coin échecs",
       description:
-        "Le profil abdosrad07, les statistiques de parties et les objectifs d'entraînement.",
+        "Le profil abdosrad07 sur Chess.com, ses classements et le bilan de ses parties publiques.",
     },
     beyond: {
       title: "Au-delà de la technologie",
