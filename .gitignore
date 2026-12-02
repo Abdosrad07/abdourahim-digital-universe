@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment
+.env
+.env*
+!.env.example
+
+# Personal media — never commit to this public repository
+assets/personal-photos.zip
+assets/personal-photos/
+photo-archive/
+photography-private/
+
+# Private media drops
+**/personal-photos.zip
+
+# Logs
+*.log
