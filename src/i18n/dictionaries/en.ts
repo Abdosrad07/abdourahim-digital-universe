@@ -349,6 +349,29 @@ export const en: Dictionary = {
     ctaGithub: "Browse GitHub",
     ctaContact: "Contact me",
   },
+  github: {
+    eyebrow: "GitHub observatory",
+    title: "Public code, as it is.",
+    accent: "Synced from the GitHub API.",
+    lead: "A living inventory of Abdosrad07's public repositories. Data comes from the GitHub API, cached server-side for one hour; no private repository is exposed.",
+    syncedNote:
+      "Nothing is published automatically: the observatory only reads what GitHub already exposes publicly.",
+    statsRepos: "Public repos",
+    statsLanguages: "Languages",
+    statsUpdated: "Latest activity",
+    languageFallback: "Not specified",
+    updatedLabel: "Updated",
+    emptyTitle: "Sync unavailable",
+    emptyBody:
+      "The GitHub API did not respond right now. The public profile remains available directly.",
+    demoLabel: "Demo",
+    ctaEyebrow: "Go further",
+    ctaTitle: "Repositories, projects, contact.",
+    ctaBody:
+      "GitHub keeps the real history; the project pages give the context of use.",
+    ctaGithub: "Open GitHub profile",
+    ctaProjects: "Explore the projects",
+  },
   sections: {
     journey: {
       title: "Journey",

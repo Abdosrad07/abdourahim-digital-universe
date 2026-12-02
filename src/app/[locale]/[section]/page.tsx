@@ -17,7 +17,10 @@ type Props = {
 export function generateStaticParams() {
   return locales.flatMap((locale) =>
     plannedSections
-      .filter((section) => section !== "journey" && section !== "projects")
+      .filter(
+        (section) =>
+          section !== "journey" && section !== "projects" && section !== "github",
+      )
       .map((section) => ({ locale, section })),
   );
 }

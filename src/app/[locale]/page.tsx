@@ -183,7 +183,7 @@ export default async function HomePage({
                       {String(index + 1).padStart(2, "0")}
                     </span>
                     <Badge>
-                      {key === "journey" || key === "projects"
+                      {key === "journey" || key === "projects" || key === "github"
                         ? dict.common.live
                         : dict.common.comingSoon}
                     </Badge>

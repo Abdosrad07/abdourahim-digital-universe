@@ -348,6 +348,29 @@ export const fr = {
     ctaGithub: "Parcourir GitHub",
     ctaContact: "Me contacter",
   },
+  github: {
+    eyebrow: "Observatoire GitHub",
+    title: "Le code public, tel qu'il est.",
+    accent: "Synchronisé depuis l'API GitHub.",
+    lead: "Un inventaire vivant des dépôts publics du compte Abdosrad07. Les données viennent de l'API GitHub, mises en cache une heure côté serveur ; aucun dépôt privé n'est exposé.",
+    syncedNote:
+      "Aucun dépôt n'est publié automatiquement : l'observatoire lit uniquement ce que GitHub expose déjà publiquement.",
+    statsRepos: "Dépôts publics",
+    statsLanguages: "Langages",
+    statsUpdated: "Dernière activité",
+    languageFallback: "Non renseigné",
+    updatedLabel: "Mis à jour le",
+    emptyTitle: "Synchronisation indisponible",
+    emptyBody:
+      "L'API GitHub n'a pas répondu pour le moment. Le profil public reste consultable directement.",
+    demoLabel: "Démo",
+    ctaEyebrow: "Pour aller plus loin",
+    ctaTitle: "Les dépôts, les projets, le contact.",
+    ctaBody:
+      "GitHub garde l'historique réel ; les fiches projets donnent le contexte d'usage.",
+    ctaGithub: "Ouvrir le profil GitHub",
+    ctaProjects: "Explorer les projets",
+  },
   sections: {
     journey: {
       title: "Parcours",
