@@ -218,6 +218,136 @@ export const fr = {
     ctaGithub: "Voir GitHub",
     ctaContact: "Me contacter",
   },
+  projects: {
+    eyebrow: "Projets",
+    title: "Des systèmes construits autour d'un besoin réel.",
+    accent: "Publics seulement quand ils peuvent l'être.",
+    lead: "Une sélection de travaux publics : dépôts, démos et statut réel de chaque projet. Ce qui reste privé, interne ou inachevé n'est pas exposé ici.",
+    statusLabel: "Statut des projets",
+    statusNote:
+      "Chaque fiche renvoie au dépôt public ou à la démo quand ils existent. Aucun projet n'est présenté comme terminé sans preuve accessible.",
+    featuredEyebrow: "Sélection",
+    featuredTitle: "Six travaux qui structurent la pratique.",
+    featuredIntro:
+      "Réseaux, IA appliquée, données et systèmes embarqués — avec la même exigence : un usage identifiable et un code consultable.",
+    demoLabel: "Voir la démo",
+    items: [
+      {
+        name: "GeNeSy",
+        tag: "NetDevOps · IA",
+        status: "En cours",
+        summary:
+          "Plateforme de gestion, de sécurité et d'automatisation du réseau, pensée pour une architecture cloud-edge assistée par IA.",
+        stack: "Cloud-Edge · automatisation réseau",
+        repo: "https://github.com/Abdosrad07/GeNeSy",
+        demo: "",
+      },
+      {
+        name: "SupOneAI",
+        tag: "IA appliquée",
+        status: "En cours",
+        summary:
+          "Assistant RAG hybride : recherche documentaire et réponses adossées à des sources.",
+        stack: "JavaScript · recherche augmentée",
+        repo: "https://github.com/Abdosrad07/SupOneAI",
+        demo: "",
+      },
+      {
+        name: "VoiceOps",
+        tag: "Télécoms · IA",
+        status: "En cours",
+        summary:
+          "Agent audio dédié au troubleshooting télécom : comprendre une demande vocale et guider le diagnostic.",
+        stack: "Python · agent vocal",
+        repo: "https://github.com/Abdosrad07/voiceops",
+        demo: "",
+      },
+      {
+        name: "PyroLens",
+        tag: "Données satellites",
+        status: "Démo publique",
+        summary:
+          "Comparaison de données satellites MODIS/VIIRS pour observer les départs de feu et leur évolution.",
+        stack: "Python · données géospatiales",
+        repo: "https://github.com/Abdosrad07/pyrolens",
+        demo: "https://pyrolens-beta.vercel.app",
+      },
+      {
+        name: "POSTrack",
+        tag: "Web · données",
+        status: "En cours",
+        summary:
+          "Plateforme de suivi des points de vente et de leur activité opérationnelle.",
+        stack: "JavaScript · application web",
+        repo: "https://github.com/Abdosrad07/POSTrack",
+        demo: "",
+      },
+      {
+        name: "embedded-network-supervision",
+        tag: "Systèmes embarqués",
+        status: "Prototype",
+        summary:
+          "Système miniature de supervision réseau : Arduino et Python échangent via UART, avec visualisation en temps réel.",
+        stack: "Arduino · UART · Python",
+        repo: "https://github.com/Abdosrad07/embedded-network-supervision",
+        demo: "",
+      },
+    ],
+    moreEyebrow: "Autres travaux publics",
+    moreTitle: "Le reste du carnet de bord.",
+    moreIntro:
+      "Des prototypes et applications publiés au fil des cours, des hackathons et des expérimentations personnelles.",
+    more: [
+      {
+        name: "SIGIS",
+        tag: "Application métier",
+        summary: "Gestion client-serveur des inscriptions et de la scolarité.",
+        repo: "https://github.com/Abdosrad07/SIGIS",
+        demo: "",
+      },
+      {
+        name: "SpamGuard",
+        tag: "Cybersécurité",
+        summary: "Détection de SMS frauduleux.",
+        repo: "https://github.com/Abdosrad07/SpamGuard",
+        demo: "",
+      },
+      {
+        name: "MissionHub",
+        tag: "Web",
+        summary: "Micro-missions gamifiées pour engager une communauté.",
+        repo: "https://github.com/Abdosrad07/MissionHub",
+        demo: "https://mission-hub-seven.vercel.app",
+      },
+      {
+        name: "PiMarket",
+        tag: "Écosystème Pi",
+        summary: "Marketplace pour échanger biens et services en Pi ou en argent.",
+        repo: "https://github.com/Abdosrad07/pimarket",
+        demo: "",
+      },
+      {
+        name: "surveillance-acoustique-arduino",
+        tag: "Embarqué",
+        summary: "Station de surveillance acoustique temps réel avec Arduino.",
+        repo: "https://github.com/Abdosrad07/surveillance-acoustique-arduino",
+        demo: "",
+      },
+      {
+        name: "Offloria",
+        tag: "Éducation",
+        summary: "Serveur de contenus éducatifs accessibles hors ligne.",
+        repo: "https://github.com/Abdosrad07/Offloria",
+        demo: "",
+      },
+    ],
+    ctaEyebrow: "Tout le code",
+    ctaTitle: "Le dépôt public est le meilleur CV.",
+    ctaBody:
+      "Les projets listés ici renvoient vers GitHub, où l'historique de commits montre l'avancement réel.",
+    ctaGithub: "Parcourir GitHub",
+    ctaContact: "Me contacter",
+  },
   sections: {
     journey: {
       title: "Parcours",
@@ -227,7 +357,7 @@ export const fr = {
     projects: {
       title: "Projets",
       description:
-        "Un explorateur de projets : recherche, filtres par domaine et études de cas détaillées.",
+        "Travaux publics vérifiés : dépôts, démos et statut réel de chaque projet.",
     },
     github: {
       title: "Observatoire GitHub",

@@ -219,6 +219,136 @@ export const en: Dictionary = {
     ctaGithub: "View GitHub",
     ctaContact: "Contact me",
   },
+  projects: {
+    eyebrow: "Projects",
+    title: "Systems built around a real need.",
+    accent: "Public only when they can be.",
+    lead: "A selection of public work: repositories, demos and the real status of each project. Anything private, internal or unfinished is not exposed here.",
+    statusLabel: "Project status",
+    statusNote:
+      "Each entry links to the public repository or demo when they exist. No project is presented as finished without accessible evidence.",
+    featuredEyebrow: "Selection",
+    featuredTitle: "Six works that shape the practice.",
+    featuredIntro:
+      "Networks, applied AI, data and embedded systems — with the same standard: an identifiable use case and readable code.",
+    demoLabel: "View demo",
+    items: [
+      {
+        name: "GeNeSy",
+        tag: "NetDevOps · AI",
+        status: "In progress",
+        summary:
+          "Network management, security and automation platform designed for an AI-assisted cloud-edge architecture.",
+        stack: "Cloud-Edge · network automation",
+        repo: "https://github.com/Abdosrad07/GeNeSy",
+        demo: "",
+      },
+      {
+        name: "SupOneAI",
+        tag: "Applied AI",
+        status: "In progress",
+        summary:
+          "Hybrid RAG assistant: document retrieval and answers grounded in sources.",
+        stack: "JavaScript · augmented retrieval",
+        repo: "https://github.com/Abdosrad07/SupOneAI",
+        demo: "",
+      },
+      {
+        name: "VoiceOps",
+        tag: "Telecom · AI",
+        status: "In progress",
+        summary:
+          "Audio agent for telecom troubleshooting: understand a spoken request and guide the diagnosis.",
+        stack: "Python · voice agent",
+        repo: "https://github.com/Abdosrad07/voiceops",
+        demo: "",
+      },
+      {
+        name: "PyroLens",
+        tag: "Satellite data",
+        status: "Public demo",
+        summary:
+          "Comparison of MODIS/VIIRS satellite data to observe fire outbreaks and how they evolve.",
+        stack: "Python · geospatial data",
+        repo: "https://github.com/Abdosrad07/pyrolens",
+        demo: "https://pyrolens-beta.vercel.app",
+      },
+      {
+        name: "POSTrack",
+        tag: "Web · data",
+        status: "In progress",
+        summary:
+          "Point-of-sale tracking platform and its operational activity.",
+        stack: "JavaScript · web application",
+        repo: "https://github.com/Abdosrad07/POSTrack",
+        demo: "",
+      },
+      {
+        name: "embedded-network-supervision",
+        tag: "Embedded systems",
+        status: "Prototype",
+        summary:
+          "Miniature network supervision system: Arduino and Python exchange over UART, with real-time visualisation.",
+        stack: "Arduino · UART · Python",
+        repo: "https://github.com/Abdosrad07/embedded-network-supervision",
+        demo: "",
+      },
+    ],
+    moreEyebrow: "Other public work",
+    moreTitle: "The rest of the logbook.",
+    moreIntro:
+      "Prototypes and applications published through courses, hackathons and personal experiments.",
+    more: [
+      {
+        name: "SIGIS",
+        tag: "Business app",
+        summary: "Client-server management of admissions and student records.",
+        repo: "https://github.com/Abdosrad07/SIGIS",
+        demo: "",
+      },
+      {
+        name: "SpamGuard",
+        tag: "Cybersecurity",
+        summary: "Fraudulent SMS detection.",
+        repo: "https://github.com/Abdosrad07/SpamGuard",
+        demo: "",
+      },
+      {
+        name: "MissionHub",
+        tag: "Web",
+        summary: "Gamified micro-missions to engage a community.",
+        repo: "https://github.com/Abdosrad07/MissionHub",
+        demo: "https://mission-hub-seven.vercel.app",
+      },
+      {
+        name: "PiMarket",
+        tag: "Pi ecosystem",
+        summary: "Marketplace to trade goods and services in Pi or cash.",
+        repo: "https://github.com/Abdosrad07/pimarket",
+        demo: "",
+      },
+      {
+        name: "surveillance-acoustique-arduino",
+        tag: "Embedded",
+        summary: "Real-time acoustic monitoring station built with Arduino.",
+        repo: "https://github.com/Abdosrad07/surveillance-acoustique-arduino",
+        demo: "",
+      },
+      {
+        name: "Offloria",
+        tag: "Education",
+        summary: "Server for educational content available offline.",
+        repo: "https://github.com/Abdosrad07/Offloria",
+        demo: "",
+      },
+    ],
+    ctaEyebrow: "All the code",
+    ctaTitle: "The public repository is the best CV.",
+    ctaBody:
+      "Every project listed here links to GitHub, where the commit history shows real progress.",
+    ctaGithub: "Browse GitHub",
+    ctaContact: "Contact me",
+  },
   sections: {
     journey: {
       title: "Journey",
@@ -228,7 +358,7 @@ export const en: Dictionary = {
     projects: {
       title: "Projects",
       description:
-        "A project explorer with search, domain filters and detailed case studies.",
+        "Verified public work: repositories, demos and the real status of each project.",
     },
     github: {
       title: "GitHub Observatory",
