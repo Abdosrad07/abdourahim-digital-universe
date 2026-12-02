@@ -29,7 +29,7 @@ function isAllowedPublicPath(segments: string[]): boolean {
   return STATIC_PUBLIC_ROUTES.has(rest[0]) || PLANNED_PUBLIC_ROUTES.has(rest[0]);
 }
 
-export function proxy(request: NextRequest) {
+export function middleware(request: NextRequest) {
   return handleRequest(request);
 }
 
