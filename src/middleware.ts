@@ -47,17 +47,15 @@ async function handleRequest(request: NextRequest) {
     if (!isAllowedPublicPath(segments)) {
       const locale = segments[0] === "en" ? "en" : "fr";
       const target = request.nextUrl.clone();
-      target.pathname = `/${locale}/404`;
+      target.pathname = `/${locale}/not-found-status`;
       target.search = "";
 
       // notFound() renders an empty shell on hard navigation (next.js#99287),
       // so unknown paths are rewritten to a real, localized 404 page.
-      // Route metadata is skipped on rewrites, so noindex is set here.
-      const response = NextResponse.rewrite(target, {
+      // Vercel discards a 404 status set here, so the route handler returns it.
+      return NextResponse.rewrite(target, {
         request: { headers: requestHeaders },
       });
-      response.headers.set("x-robots-tag", "noindex");
-      return response;
     }
 
     return NextResponse.next({ request: { headers: requestHeaders } });
