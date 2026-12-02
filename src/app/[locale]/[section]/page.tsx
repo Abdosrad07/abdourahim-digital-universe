@@ -19,7 +19,10 @@ export function generateStaticParams() {
     plannedSections
       .filter(
         (section) =>
-          section !== "journey" && section !== "projects" && section !== "github",
+          section !== "journey" &&
+          section !== "projects" &&
+          section !== "github" &&
+          section !== "competitions",
       )
       .map((section) => ({ locale, section })),
   );

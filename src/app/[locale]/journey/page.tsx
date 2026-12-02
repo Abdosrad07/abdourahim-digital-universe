@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 import { Badge } from "@/components/ui/badge";
 import { ButtonLink } from "@/components/ui/button-link";
@@ -126,9 +127,17 @@ export default async function JourneyPage({
                 {journey.milestonesTitle}
               </h2>
             </div>
-            <p className="max-w-sm text-sm leading-relaxed text-muted">
-              {journey.milestonesIntro}
-            </p>
+            <div className="max-w-sm">
+              <p className="text-sm leading-relaxed text-muted">
+                {journey.milestonesIntro}
+              </p>
+              <Link
+                href={`/${locale}/competitions`}
+                className="mt-3 inline-flex items-center gap-1.5 text-xs font-medium text-accent transition-colors hover:text-accent/80"
+              >
+                {journey.milestonesCta} →
+              </Link>
+            </div>
           </div>
 
           <div className="mt-12 grid gap-4 sm:grid-cols-3">

@@ -182,6 +182,7 @@ export const fr = {
     milestonesEyebrow: "Repères",
     milestonesTitle: "Hackathons et défis",
     milestonesIntro: "Participations documentées, sans classement ni résultat revendiqué.",
+    milestonesCta: "Voir le registre",
     milestones: [
       {
         title: "NASA Space Apps Challenge",
@@ -370,6 +371,69 @@ export const fr = {
       "GitHub garde l'historique réel ; les fiches projets donnent le contexte d'usage.",
     ctaGithub: "Ouvrir le profil GitHub",
     ctaProjects: "Explorer les projets",
+  },
+  competitions: {
+    eyebrow: "Compétitions",
+    title: "Participer, apprendre, comparer.",
+    accent: "Des participations, pas des trophées inventés.",
+    lead: "Hackathons et défis documentés avec leur statut réel : participation. Aucun classement, prix ou résultat n'est revendiqué sans preuve.",
+    statusLabel: "Statut des participations",
+    statusNote:
+      "Seules les participations confirmées figurent ici. Un résultat n'apparaît que s'il peut être vérifié publiquement.",
+    registryEyebrow: "Registre",
+    registryTitle: "Quatre participations, trois écosystèmes.",
+    registryIntro:
+      "Des contextes différents — données ouvertes, agents vocaux, écosystème Pi — pour confronter les compétences à un temps limité.",
+    items: [
+      {
+        year: "2026",
+        name: "NASA Space Apps Challenge",
+        tag: "Hackathon",
+        detail: "Participation à l'édition 2026.",
+      },
+      {
+        year: "2026",
+        name: "AssemblyAI Voice Agent Challenge",
+        tag: "Hackathon",
+        detail: "Participation au défi consacré aux agents vocaux.",
+      },
+      {
+        year: "2025",
+        name: "NASA Space Apps Challenge",
+        tag: "Hackathon",
+        detail: "Participation à l'édition 2025.",
+      },
+      {
+        year: "—",
+        name: "Pi Network",
+        tag: "Écosystème",
+        detail: "Participation aux défis de l'écosystème.",
+      },
+    ],
+    rulesEyebrow: "Règles de publication",
+    rulesTitle: "Ce que cette page s'interdit.",
+    rulesIntro:
+      "La même exigence que sur le reste du site : dire ce qui est vérifiable, taire le reste.",
+    rules: [
+      {
+        title: "Participation, pas palmarès",
+        body: "Un hackathon est d'abord un temps d'apprentissage. Sans résultat vérifiable, seul le fait de participer est affirmé.",
+      },
+      {
+        title: "Rien sans preuve",
+        body: "Aucun prix, classement ou mention n'apparaît sans document ou lien public.",
+      },
+      {
+        title: "Chaque édition datée",
+        body: "Les participations sont rattachées à une année précise, jamais regroupées pour gonfler un bilan.",
+      },
+    ],
+    ctaEyebrow: "La suite",
+    ctaTitle: "Les défis nourrissent le parcours.",
+    ctaBody:
+      "Les projets issus de ces participations — ou poursuivis après — sont documentés dans les modules Parcours et Projets.",
+    ctaJourney: "Voir le parcours",
+    ctaGithub: "Voir GitHub",
   },
   sections: {
     journey: {

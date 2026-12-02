@@ -183,6 +183,7 @@ export const en: Dictionary = {
     milestonesEyebrow: "Milestones",
     milestonesTitle: "Hackathons and challenges",
     milestonesIntro: "Documented participations, with no ranking or result claimed.",
+    milestonesCta: "View the registry",
     milestones: [
       {
         title: "NASA Space Apps Challenge",
@@ -371,6 +372,69 @@ export const en: Dictionary = {
       "GitHub keeps the real history; the project pages give the context of use.",
     ctaGithub: "Open GitHub profile",
     ctaProjects: "Explore the projects",
+  },
+  competitions: {
+    eyebrow: "Competitions",
+    title: "Compete, learn, compare.",
+    accent: "Participations, not invented trophies.",
+    lead: "Hackathons and challenges documented with their real status: participation. No ranking, prize or result is claimed without evidence.",
+    statusLabel: "Participation status",
+    statusNote:
+      "Only confirmed participations appear here. A result is listed only when it can be publicly verified.",
+    registryEyebrow: "Registry",
+    registryTitle: "Four participations, three ecosystems.",
+    registryIntro:
+      "Different settings — open data, voice agents, the Pi ecosystem — to test skills against a time limit.",
+    items: [
+      {
+        year: "2026",
+        name: "NASA Space Apps Challenge",
+        tag: "Hackathon",
+        detail: "Participation in the 2026 edition.",
+      },
+      {
+        year: "2026",
+        name: "AssemblyAI Voice Agent Challenge",
+        tag: "Hackathon",
+        detail: "Participation in the challenge dedicated to voice agents.",
+      },
+      {
+        year: "2025",
+        name: "NASA Space Apps Challenge",
+        tag: "Hackathon",
+        detail: "Participation in the 2025 edition.",
+      },
+      {
+        year: "—",
+        name: "Pi Network",
+        tag: "Ecosystem",
+        detail: "Participation in the ecosystem's challenges.",
+      },
+    ],
+    rulesEyebrow: "Publishing rules",
+    rulesTitle: "What this page refuses to do.",
+    rulesIntro:
+      "The same standard as the rest of the site: state what is verifiable, keep the rest quiet.",
+    rules: [
+      {
+        title: "Participation, not a track record",
+        body: "A hackathon is first a learning window. Without a verifiable result, only the participation is stated.",
+      },
+      {
+        title: "Nothing without proof",
+        body: "No prize, ranking or mention appears without a document or public link.",
+      },
+      {
+        title: "Every edition dated",
+        body: "Participations are tied to a precise year, never merged to inflate a record.",
+      },
+    ],
+    ctaEyebrow: "What's next",
+    ctaTitle: "Challenges feed the journey.",
+    ctaBody:
+      "Projects born from these participations — or continued afterwards — are documented in the Journey and Projects modules.",
+    ctaJourney: "View the journey",
+    ctaGithub: "View GitHub",
   },
   sections: {
     journey: {
