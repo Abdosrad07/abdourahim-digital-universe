@@ -21,6 +21,7 @@ export const fr = {
     language: "Langue",
     external: "ouvre un nouvel onglet",
     menu: "Menu",
+    live: "En ligne",
   },
   home: {
     eyebrow: "Univers personnel — 2026",
@@ -99,11 +100,129 @@ export const fr = {
     linkedinNote: "Profil professionnel.",
     formNote: "Formulaire — bientôt",
   },
+  journey: {
+    eyebrow: "Parcours",
+    title: "Relier le réseau, le code et l'usage.",
+    accent: "Une trajectoire encore en écriture.",
+    lead: "Un cursus en réseaux et télécommunications à Sup'PTIC, prolongé par le NetDevOps, le cloud et l'IA appliquée. Chaque étape est documentée avec son statut réel.",
+    chaptersEyebrow: "Les étapes",
+    chaptersTitle: "Du signal au service.",
+    chaptersIntro:
+      "Une progression qui garde les fondations visibles, sans sauter du protocole à l'interface.",
+    statusLabel: "Statut des informations",
+    statusNote:
+      "Formation en cours, travaux publics ou exploration : chaque étape indique ce qu'elle est. Aucun résultat non vérifié n'est revendiqué.",
+    chapters: [
+      {
+        index: "01",
+        tag: "En cours",
+        title: "Sup'PTIC — réseaux & télécommunications",
+        body: "Le socle du parcours : comprendre les protocoles, l'infrastructure et le diagnostic avant d'automatiser quoi que ce soit.",
+        points: [
+          "Cursus d'ingénieur en réseaux et télécommunications, à Yaoundé",
+          "Protocoles, infrastructure et diagnostic réseau",
+          "Lecture des systèmes qui connectent les services",
+        ],
+      },
+      {
+        index: "02",
+        tag: "Pratique",
+        title: "Du code pour le réseau",
+        body: "Python, Django et FastAPI pour outiller le diagnostic et les services ; React quand il faut rendre les données lisibles.",
+        points: [
+          "Outils et scripts de diagnostic réseau",
+          "Back-ends et APIs en Python",
+          "Interfaces web en React",
+        ],
+      },
+      {
+        index: "03",
+        tag: "Travaux",
+        title: "NetDevOps — automatiser la périphérie",
+        body: "GeNeSy explore l'automatisation des politiques réseau en périphérie, avec une feuille de route suivie dans GitHub Projects V2.",
+        points: [
+          "Politiques réseau automatisées en edge",
+          "Pilotage visible via GitHub Projects V2",
+          "Cloud et infrastructure as code — en apprentissage",
+        ],
+      },
+      {
+        index: "04",
+        tag: "Exploration",
+        title: "Embarqué — du signal au tableau de bord",
+        body: "Arduino et UART pour superviser du matériel et relier le terrain au logiciel.",
+        points: [
+          "Supervision de liaisons UART",
+          "Prototypage embarqué avec Arduino",
+        ],
+      },
+      {
+        index: "05",
+        tag: "Exploration",
+        title: "IA appliquée — des usages précis",
+        body: "Des assistants et des modèles au service d'un problème concret : recherche augmentée, diagnostic vocal, imagerie satellite.",
+        points: [
+          "SupOneAI — assistant RAG hybride",
+          "VoiceOps — agent vocal de diagnostic réseau",
+          "PyroLens — comparaison d'images MODIS et VIIRS",
+        ],
+      },
+      {
+        index: "06",
+        tag: "Ambition",
+        title: "La suite — approfondir et documenter",
+        body: "Continuer à relier l'infrastructure, le code et les usages, en documentant chaque étape publiquement et en gardant privé ce qui doit le rester.",
+        points: [
+          "Approfondir le NetDevOps et le cloud",
+          "Documenter les travaux en cours, sans les survendre",
+          "Faire grandir les modules du site au rythme des acquis",
+        ],
+      },
+    ],
+    milestonesEyebrow: "Repères",
+    milestonesTitle: "Hackathons et défis",
+    milestonesIntro: "Participations documentées, sans classement ni résultat revendiqué.",
+    milestones: [
+      {
+        title: "NASA Space Apps Challenge",
+        detail: "Participations en 2025 et 2026.",
+        tag: "Hackathon",
+      },
+      {
+        title: "AssemblyAI Voice Agent Challenge",
+        detail: "Participation en 2026.",
+        tag: "Hackathon",
+      },
+      {
+        title: "Pi Network",
+        detail: "Participation aux défis de l'écosystème.",
+        tag: "Hackathon",
+      },
+    ],
+    principlesEyebrow: "Fil conducteur",
+    principlesTitle: "Trois règles, tenues sur la durée.",
+    principles: [
+      {
+        title: "Comprendre avant d'automatiser",
+        body: "Le diagnostic d'abord : un script n'a de valeur que si la lecture du réseau est juste.",
+      },
+      {
+        title: "Mesurer plutôt qu'affirmer",
+        body: "Pas de résultat sans preuve. Les travaux en cours sont annoncés comme tels.",
+      },
+      {
+        title: "Documenter en public",
+        body: "GitHub comme carnet de bord, en gardant privé ce qui doit le rester.",
+      },
+    ],
+    ctaGithub: "Voir GitHub",
+    ctaContact: "Me contacter",
+  },
   sections: {
     journey: {
       title: "Parcours",
       description:
-        "Formation, étapes académiques, projets et expériences, dans une chronologie interactive.",
+        "Formation, axes techniques et travaux publics, avec le statut de chaque étape.",
     },
     projects: {
       title: "Projets",

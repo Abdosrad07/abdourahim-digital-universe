@@ -23,6 +23,7 @@ export const en: Dictionary = {
     language: "Language",
     external: "opens in a new tab",
     menu: "Menu",
+    live: "Live",
   },
   home: {
     eyebrow: "Personal universe — 2026",
@@ -100,11 +101,129 @@ export const en: Dictionary = {
     linkedinNote: "Professional profile.",
     formNote: "Form — coming soon",
   },
+  journey: {
+    eyebrow: "Journey",
+    title: "Connecting the network, the code and the use case.",
+    accent: "A trajectory still being written.",
+    lead: "A networks and telecommunications path at Sup'PTIC, extended by NetDevOps, cloud and applied AI. Every step is documented with its real status.",
+    chaptersEyebrow: "The steps",
+    chaptersTitle: "From the signal to the service.",
+    chaptersIntro:
+      "A progression that keeps the foundations visible, without jumping from protocol to interface.",
+    statusLabel: "Information status",
+    statusNote:
+      "Ongoing education, public work or exploration: each step says what it is. No unverified result is claimed.",
+    chapters: [
+      {
+        index: "01",
+        tag: "Ongoing",
+        title: "Sup'PTIC — networks & telecommunications",
+        body: "The foundation of the path: understanding protocols, infrastructure and diagnostics before automating anything.",
+        points: [
+          "Engineering studies in networks and telecommunications, in Yaoundé",
+          "Protocols, infrastructure and network diagnostics",
+          "Reading the systems that connect services",
+        ],
+      },
+      {
+        index: "02",
+        tag: "Practice",
+        title: "Code for the network",
+        body: "Python, Django and FastAPI to equip diagnostics and services; React when data needs to become readable.",
+        points: [
+          "Network diagnostics tools and scripts",
+          "Python back ends and APIs",
+          "React web interfaces",
+        ],
+      },
+      {
+        index: "03",
+        tag: "Work",
+        title: "NetDevOps — automating the edge",
+        body: "GeNeSy explores edge network-policy automation, with a roadmap tracked in GitHub Projects V2.",
+        points: [
+          "Automated network policies at the edge",
+          "Visible planning via GitHub Projects V2",
+          "Cloud and infrastructure as code — learning",
+        ],
+      },
+      {
+        index: "04",
+        tag: "Exploration",
+        title: "Embedded — from signal to dashboard",
+        body: "Arduino and UART to supervise hardware and connect the field to software.",
+        points: [
+          "UART link supervision",
+          "Embedded prototyping with Arduino",
+        ],
+      },
+      {
+        index: "05",
+        tag: "Exploration",
+        title: "Applied AI — precise use cases",
+        body: "Assistants and models serving a concrete problem: augmented search, voice diagnostics, satellite imagery.",
+        points: [
+          "SupOneAI — hybrid RAG assistant",
+          "VoiceOps — voice network-troubleshooting agent",
+          "PyroLens — MODIS and VIIRS image comparison",
+        ],
+      },
+      {
+        index: "06",
+        tag: "Ambition",
+        title: "What comes next — deepen and document",
+        body: "Keep connecting infrastructure, code and use cases, documenting each step in public while keeping private what must stay private.",
+        points: [
+          "Deepen NetDevOps and cloud",
+          "Document work in progress without overselling it",
+          "Grow the site's modules at the pace of real progress",
+        ],
+      },
+    ],
+    milestonesEyebrow: "Milestones",
+    milestonesTitle: "Hackathons and challenges",
+    milestonesIntro: "Documented participations, with no ranking or result claimed.",
+    milestones: [
+      {
+        title: "NASA Space Apps Challenge",
+        detail: "Participations in 2025 and 2026.",
+        tag: "Hackathon",
+      },
+      {
+        title: "AssemblyAI Voice Agent Challenge",
+        detail: "Participation in 2026.",
+        tag: "Hackathon",
+      },
+      {
+        title: "Pi Network",
+        detail: "Participation in the ecosystem's challenges.",
+        tag: "Hackathon",
+      },
+    ],
+    principlesEyebrow: "Guiding thread",
+    principlesTitle: "Three rules, held over time.",
+    principles: [
+      {
+        title: "Understand before automating",
+        body: "Diagnostics first: a script is only worth something when the reading of the network is right.",
+      },
+      {
+        title: "Measure rather than assert",
+        body: "No result without proof. Work in progress is announced as such.",
+      },
+      {
+        title: "Document in public",
+        body: "GitHub as a logbook, while keeping private what must stay private.",
+      },
+    ],
+    ctaGithub: "View GitHub",
+    ctaContact: "Contact me",
+  },
   sections: {
     journey: {
       title: "Journey",
       description:
-        "Education, academic milestones, projects and experiences in an interactive timeline.",
+        "Education, technical focus and public work, with the status of each step.",
     },
     projects: {
       title: "Projects",

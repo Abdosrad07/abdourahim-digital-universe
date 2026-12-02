@@ -182,7 +182,9 @@ export default async function HomePage({
                     <span className="font-mono text-[11px] text-muted">
                       {String(index + 1).padStart(2, "0")}
                     </span>
-                    <Badge>{dict.common.comingSoon}</Badge>
+                    <Badge>
+                      {key === "journey" ? dict.common.live : dict.common.comingSoon}
+                    </Badge>
                   </div>
                   <div>
                     <h3 className="text-lg font-medium">{section.title}</h3>
