@@ -52,10 +52,9 @@ async function handleRequest(request: NextRequest) {
 
       // notFound() renders an empty shell on hard navigation (next.js#99287),
       // so unknown paths are rewritten to a real, localized 404 page.
-      // Route metadata is skipped on 404 rewrites, so noindex is set here.
+      // Route metadata is skipped on rewrites, so noindex is set here.
       const response = NextResponse.rewrite(target, {
         request: { headers: requestHeaders },
-        status: 404,
       });
       response.headers.set("x-robots-tag", "noindex");
       return response;
