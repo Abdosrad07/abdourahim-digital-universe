@@ -546,6 +546,136 @@ export const en: Dictionary = {
     ctaProfile: "View the Chess.com profile",
     ctaContact: "Contact me",
   },
+  lab: {
+    eyebrow: "Laboratory",
+    title: "Experiment before promising.",
+    accent: "Public repositories as a lab notebook.",
+    lead: "The laboratory gathers technical experiments documented by public code: networks, embedded systems, cybersecurity, automation and applied AI. Nothing is listed without a repository to read.",
+    tracksEyebrow: "Workstreams",
+    tracksTitle: "Four fields of experimentation.",
+    tracksIntro:
+      "Each workstream points to public repositories; private work stays off this page.",
+    tracks: [
+      {
+        index: "01",
+        tag: "Networks",
+        title: "Network supervision and automation",
+        body: "Understanding what the network reports: protocols, status feedback and automation of repetitive tasks.",
+        repos: [
+          {
+            name: "embedded-network-supervision",
+            detail:
+              "Miniature supervision: Arduino and Python exchange over UART, with real-time visualisation.",
+            url: "https://github.com/Abdosrad07/embedded-network-supervision",
+          },
+          {
+            name: "GeNeSy",
+            detail:
+              "Network management, security and automation platform on an AI-assisted cloud-edge architecture.",
+            url: "https://github.com/Abdosrad07/GeNeSy",
+          },
+        ],
+      },
+      {
+        index: "02",
+        tag: "Embedded",
+        title: "Sensors, signals and real time",
+        body: "Making the physical world talk to software: acquisition, serial protocols and visualisation.",
+        repos: [
+          {
+            name: "surveillance-acoustique-arduino",
+            detail:
+              "Real-time acoustic monitoring station with Arduino UNO, sound sensor and I2C LCD screen.",
+            url: "https://github.com/Abdosrad07/surveillance-acoustique-arduino",
+          },
+          {
+            name: "projet-collectif",
+            detail: "Digital twin prototype for a vegetable garden.",
+            url: "https://github.com/Abdosrad07/projet-collectif",
+          },
+        ],
+      },
+      {
+        index: "03",
+        tag: "Security",
+        title: "Detect and document threats",
+        body: "Analysing suspicious signals and recording the findings: security as an exercise in reading.",
+        repos: [
+          {
+            name: "SpamGuard",
+            detail: "Application that tells whether an SMS is a scam.",
+            url: "https://github.com/Abdosrad07/SpamGuard",
+          },
+          {
+            name: "Systems-and-Networks-Security",
+            detail:
+              "Security project deliverables produced within the ENIX academy.",
+            url: "https://github.com/Abdosrad07/Systems-and-Networks-Security",
+          },
+        ],
+      },
+      {
+        index: "04",
+        tag: "Applied AI",
+        title: "Models serving a use case",
+        body: "Connecting retrieval, voice and data to a concrete problem while keeping the limits visible.",
+        repos: [
+          {
+            name: "SupOneAI",
+            detail:
+              "Hybrid RAG assistant: document retrieval and answers grounded in sources.",
+            url: "https://github.com/Abdosrad07/SupOneAI",
+          },
+          {
+            name: "VoiceOps",
+            detail: "Audio agent for telecom troubleshooting.",
+            url: "https://github.com/Abdosrad07/voiceops",
+          },
+          {
+            name: "PyroLens",
+            detail: "Comparison of MODIS/VIIRS satellite data.",
+            url: "https://github.com/Abdosrad07/pyrolens",
+          },
+        ],
+      },
+    ],
+    methodEyebrow: "Method",
+    methodTitle: "Repository first.",
+    methodIntro:
+      "An experiment only counts if it can be reviewed: code, limits and next steps.",
+    method: [
+      {
+        title: "One repository per idea",
+        body: "Each experiment keeps its commit history, publicly visible when it can be.",
+      },
+      {
+        title: "Explicit limits",
+        body: "A prototype is announced as a prototype; results are not extrapolated beyond what is measured.",
+      },
+      {
+        title: "Private stays private",
+        body: "Internal or sensitive work is not listed, even when it exists.",
+      },
+    ],
+    stackEyebrow: "Tools",
+    stackTitle: "What comes back most often.",
+    stackIntro: "Building blocks chosen to prototype fast, measure and document.",
+    stack: [
+      "Python",
+      "JavaScript / TypeScript",
+      "Arduino",
+      "UART",
+      "Next.js",
+      "Supabase",
+      "Git / GitHub",
+    ],
+    ctaEyebrow: "Explore",
+    ctaTitle: "Code says more than a description.",
+    ctaBody:
+      "Public repositories hold the real history of the experiments.",
+    ctaGithub: "Browse GitHub",
+    ctaProjects: "View the projects",
+  },
   sections: {
     journey: {
       title: "Journey",
@@ -575,7 +705,7 @@ export const en: Dictionary = {
     lab: {
       title: "Technical lab",
       description:
-        "Networking, Linux, cloud, cybersecurity, automation and AI experiments.",
+        "Experiments documented by public repositories: networks, embedded systems, security and applied AI.",
     },
     chess: {
       title: "Chess corner",

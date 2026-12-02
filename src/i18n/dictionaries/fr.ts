@@ -546,6 +546,136 @@ export const fr = {
     ctaProfile: "Voir le profil Chess.com",
     ctaContact: "Me contacter",
   },
+  lab: {
+    eyebrow: "Laboratoire",
+    title: "Expérimenter avant de promettre.",
+    accent: "Des dépôts publics comme carnet de laboratoire.",
+    lead: "Le laboratoire rassemble les expérimentations techniques documentées par du code public : réseaux, systèmes embarqués, cybersécurité, automatisation et IA appliquée. Rien n'est listé sans dépôt consultable.",
+    tracksEyebrow: "Chantiers",
+    tracksTitle: "Quatre terrains d'expérimentation.",
+    tracksIntro:
+      "Chaque chantier renvoie à des dépôts publics ; les travaux privés restent hors de cette page.",
+    tracks: [
+      {
+        index: "01",
+        tag: "Réseaux",
+        title: "Supervision et automatisation réseau",
+        body: "Comprendre ce que le réseau raconte : protocoles, remontée d'état et automatisation des tâches répétitives.",
+        repos: [
+          {
+            name: "embedded-network-supervision",
+            detail:
+              "Supervision miniature : Arduino et Python échangent via UART, avec visualisation en temps réel.",
+            url: "https://github.com/Abdosrad07/embedded-network-supervision",
+          },
+          {
+            name: "GeNeSy",
+            detail:
+              "Plateforme de gestion, sécurité et automatisation réseau sur une architecture cloud-edge assistée par IA.",
+            url: "https://github.com/Abdosrad07/GeNeSy",
+          },
+        ],
+      },
+      {
+        index: "02",
+        tag: "Embarqué",
+        title: "Capteurs, signaux et temps réel",
+        body: "Faire dialoguer le monde physique et le logiciel : acquisition, protocoles série et visualisation.",
+        repos: [
+          {
+            name: "surveillance-acoustique-arduino",
+            detail:
+              "Station de surveillance acoustique temps réel avec Arduino UNO, capteur de son et écran LCD I2C.",
+            url: "https://github.com/Abdosrad07/surveillance-acoustique-arduino",
+          },
+          {
+            name: "projet-collectif",
+            detail: "Prototype de jumeau numérique pour un potager.",
+            url: "https://github.com/Abdosrad07/projet-collectif",
+          },
+        ],
+      },
+      {
+        index: "03",
+        tag: "Sécurité",
+        title: "Détecter et documenter les menaces",
+        body: "Analyser des signaux suspects et consigner les résultats : la sécurité comme exercice de lecture.",
+        repos: [
+          {
+            name: "SpamGuard",
+            detail: "Application qui indique si un SMS est une arnaque.",
+            url: "https://github.com/Abdosrad07/SpamGuard",
+          },
+          {
+            name: "Systems-and-Networks-Security",
+            detail:
+              "Livrables de projets de sécurité réalisés dans le cadre de l'académie ENIX.",
+            url: "https://github.com/Abdosrad07/Systems-and-Networks-Security",
+          },
+        ],
+      },
+      {
+        index: "04",
+        tag: "IA appliquée",
+        title: "Des modèles au service d'un usage",
+        body: "Relier recherche, voix et données à un problème concret, en gardant les limites visibles.",
+        repos: [
+          {
+            name: "SupOneAI",
+            detail:
+              "Assistant RAG hybride : recherche documentaire et réponses adossées à des sources.",
+            url: "https://github.com/Abdosrad07/SupOneAI",
+          },
+          {
+            name: "VoiceOps",
+            detail: "Agent audio dédié au troubleshooting télécom.",
+            url: "https://github.com/Abdosrad07/voiceops",
+          },
+          {
+            name: "PyroLens",
+            detail: "Comparaison de données satellites MODIS/VIIRS.",
+            url: "https://github.com/Abdosrad07/pyrolens",
+          },
+        ],
+      },
+    ],
+    methodEyebrow: "Méthode",
+    methodTitle: "Le dépôt d'abord.",
+    methodIntro:
+      "Une expérimentation ne compte que si elle peut être relue : code, limites et prochaines étapes.",
+    method: [
+      {
+        title: "Un dépôt par idée",
+        body: "Chaque expérimentation garde son historique de commits, visible publiquement quand il peut l'être.",
+      },
+      {
+        title: "Des limites explicites",
+        body: "Un prototype est annoncé comme prototype ; les résultats ne sont pas extrapolés au-delà de ce qui est mesuré.",
+      },
+      {
+        title: "Le privé reste privé",
+        body: "Les travaux internes ou sensibles ne sont pas listés, même s'ils existent.",
+      },
+    ],
+    stackEyebrow: "Outils",
+    stackTitle: "Ce qui revient le plus souvent.",
+    stackIntro: "Des briques choisies pour prototyper vite, mesurer et documenter.",
+    stack: [
+      "Python",
+      "JavaScript / TypeScript",
+      "Arduino",
+      "UART",
+      "Next.js",
+      "Supabase",
+      "Git / GitHub",
+    ],
+    ctaEyebrow: "Explorer",
+    ctaTitle: "Le code est plus bavard qu'une description.",
+    ctaBody:
+      "Les dépôts publics contiennent l'historique réel des expérimentations.",
+    ctaGithub: "Parcourir GitHub",
+    ctaProjects: "Voir les projets",
+  },
   sections: {
     journey: {
       title: "Parcours",
@@ -575,7 +705,7 @@ export const fr = {
     lab: {
       title: "Laboratoire technique",
       description:
-        "Expérimentations réseaux, Linux, cloud, cybersécurité, automatisation et IA.",
+        "Expérimentations documentées par des dépôts publics : réseaux, embarqué, sécurité et IA appliquée.",
     },
     chess: {
       title: "Coin échecs",

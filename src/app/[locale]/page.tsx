@@ -187,7 +187,8 @@ export default async function HomePage({
                       key === "projects" ||
                       key === "github" ||
                       key === "beyond" ||
-                      key === "chess"
+                      key === "chess" ||
+                      key === "lab"
                         ? dict.common.live
                         : dict.common.comingSoon}
                     </Badge>
